@@ -1,5 +1,3 @@
-### Tools
-
 * code validation: [JSLint](http://jslint.com) / [JSHint](http://jshint.com)
 * debugging:
     * [Chrome Developer Tools](https://developer.chrome.com/devtools/index)

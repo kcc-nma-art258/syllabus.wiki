@@ -1,5 +1,3 @@
-#### GitHub
-
 * Git and GitHub
     * [Official GitHub Help](https://help.github.com/)
     * [Recommended resources](https://help.github.com/articles/what-are-other-good-resources-for-learning-git-and-github)

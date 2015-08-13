@@ -2,7 +2,7 @@
 * [[Required Reading|Required Reading]]
 * [[Recommended Reading|Recommended Reading]]
 * [[Beginner Materials|Beginner Materials]]
-* [[Github|Github]]
+* [[Git & Github|Git & Github]]
 * [[Tools|Tools]]
 * [[Specific Topics|Specific Topics]]
 * [[Front-end Coding Playgrounds|Front end Coding Playgrounds]]
